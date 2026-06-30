@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Social Card Designer / 品牌风格配图设计师"
+  short_description: "Create mobile-first social carousel cards with 77 brand-inspired visual styles; supports AI image + HTML hybrid mode or pure HTML mode."
+  default_prompt: "Use $brand-social-card-designer to turn my draft, script, report summary, or knowledge framework into a polished set of mobile-first social cards. 根据我的内容推荐合适品牌风格，并自动选择混合模式或纯 HTML 模式。"

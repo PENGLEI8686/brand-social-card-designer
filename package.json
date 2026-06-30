@@ -1,0 +1,26 @@
+{
+  "name": "brand-social-card-designer",
+  "version": "0.1.0",
+  "description": "Brand-style social card designer Skill with 77 visual styles for mobile-first carousel cards.",
+  "license": "MIT",
+  "bin": {
+    "brand-social-card-designer": "bin/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "references/",
+    "agents/",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "codex-skill",
+    "skill",
+    "social-card",
+    "carousel",
+    "brand-design",
+    "html-rendering"
+  ]
+}
+
